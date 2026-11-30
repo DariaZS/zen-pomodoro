@@ -29,7 +29,7 @@ clock.draw_minute_ticks()
 clock.draw_numerals()
 
 # the Pomodoro brain - start it running so it counts down
-pomodoro = PomodoroTimer(focus_minutes=0.1, break_minutes=0.1)
+pomodoro = PomodoroTimer(focus_minutes=25, break_minutes=5)
 pomodoro.start()
 
 def toggle_start_pause():
